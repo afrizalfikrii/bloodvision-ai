@@ -1,0 +1,7 @@
+{
+    "model": "MobileNetV2",
+    "image_size": 224,
+    "num_classes": 13,
+    "preprocessing": "resize_224_then_divide_255",
+    "normalization_inside_model": "scale_2_offset_minus_1"
+}
